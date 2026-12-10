@@ -1,0 +1,23 @@
+# macOS metadata
+.DS_Store
+._*
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated app bundles and temporary builds
+*.app/
+build/
+*.iconset/
+
+# Local window titles, display identities, logs and recovery data
+/profiles/
+/backups/
+/archive/
+*.log
+/save_restore_context.txt
+
+# Keep desktop1_positions_empty.scpt: Save uses it as a runtime template.
